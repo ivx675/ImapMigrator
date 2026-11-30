@@ -139,6 +139,7 @@ namespace ImapMigrator
                     imapSource.FolderSelect(folder.FolderName);
                     var msgSet = imapSource.SelectedFolder!.CreateMessageSet(false, IMAP_t_SeqSet.Parse("1:*"), false, false, false);
 
+                    Console.WriteLine();
                     Console.WriteLine(
                         $"Copying folder {folder.FolderName} ({msgSet.Count} messages)");
 
@@ -187,6 +188,7 @@ namespace ImapMigrator
 
                     double rate = copied / folderStopwatch.Elapsed.TotalSeconds;
 
+                    Console.WriteLine();
                     Console.WriteLine(
                         $"Folder '{folder.FolderName}' copied {copied} messages, " +
                         $"{failed} failed, " +
