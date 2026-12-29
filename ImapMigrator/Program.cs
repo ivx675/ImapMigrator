@@ -161,11 +161,12 @@ namespace ImapMigrator
                         }
                         catch (IMAP_ClientException ex) {
                             try {
-                                Directory.CreateDirectory(Path.Combine("Failed", folder.FolderName));
+                                Directory.CreateDirectory(Path.Combine("Failed", source.UserName, folder.FolderName));
 
                                 using var fs = File.Create(
                                     Path.Combine(
                                         "Failed",
+                                        source.UserName,
                                         folder.FolderName,
                                         $"UID_{msg.Uid}.eml"));
 
