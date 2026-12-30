@@ -5,10 +5,12 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <InformationalVersion>1.1</InformationalVersion>
+    <VersionPrefix>1.1</VersionPrefix>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="LumiSoft.Net.dll" Version="10.6.0" />
+    <PackageReference Include="LumiSoft.Net.dll" Version="10.9.0" />
   </ItemGroup>
 
 </Project>
