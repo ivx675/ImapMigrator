@@ -177,12 +177,13 @@ Example:
 
 ```text
 Failed
-├── Inbox
-│   └── UID_12345.eml
-├── Sent
-│   └── UID_67890.eml
-└── Trash
-    └── UID_55555.eml
+└── user
+    ├── Inbox
+    │   └── UID_12345.eml
+    ├── Sent
+    │   └── UID_67890.eml
+    └── Trash
+        └── UID_55555.eml
 ```
 
 This ensures that no message is lost and problematic messages can be reviewed or imported manually later.
@@ -214,7 +215,7 @@ Failed=1
 Time=60.1s
 
 Failed messages were saved to:
-Failed\
+Failed\user\
 ```
 
 ## Notes
